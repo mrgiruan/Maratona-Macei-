@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hotsite da Maratona Orla de Maceió 2027: contagem regressiva, provas, regulamento e inscrições.">
+  <title>Página Inicial | Maratona Orla de Maceió</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+<script src="js/menu.js" defer></script>
+<script src="js/contagem.js" defer></script>
+<script src="js/slider.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Maratona Orla de Maceió - Página inicial">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span>Maratona <strong>Orla de Maceió</strong></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu</span>&#9776;
+      </button>
+      <nav aria-label="Menu principal">
+        <ul class="menu" id="menu-principal">
+          <li><a href="index.html" aria-current="page">Página Inicial</a></li>
+          <li><a href="inscricoes.html">Inscrições</a></li>
+          <li><a href="a-cidade.html">A Cidade</a></li>
+          <li><a href="proximas-maratonas.html">Próximas Maratonas</a></li>
+          <li><a href="termo-de-responsabilidade.html">Termo de Responsabilidade</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="banner" aria-labelledby="titulo-banner">
+      <div class="container">
+        <p class="eyebrow">8 de agosto de 2027 &middot; Maceió - AL</p>
+        <h1 id="titulo-banner">Maratona Orla de Maceió</h1>
+        <p class="lead">Corra entre a Ponta Verde e a Pajuçara, de frente para o mar do Paraíso das Águas.</p>
+
+        <div id="contagem" class="countdown" data-evento="2027-08-08T04:30:00-03:00" role="timer" aria-live="off" aria-label="Contagem regressiva para a largada da maratona">
+          <div class="cd-item"><span id="cd-dias" class="cd-num">--</span><span class="cd-label">dias</span></div>
+          <div class="cd-item"><span id="cd-horas" class="cd-num">--</span><span class="cd-label">horas</span></div>
+          <div class="cd-item"><span id="cd-minutos" class="cd-num">--</span><span class="cd-label">minutos</span></div>
+          <div class="cd-item"><span id="cd-segundos" class="cd-num">--</span><span class="cd-label">segundos</span></div>
+        </div>
+        <p id="cd-mensagem" class="cd-mensagem" hidden></p>
+        <div class="acoes">
+          <a class="btn" href="inscricoes.html">Quero me inscrever</a>
+          <a class="btn btn-outline" href="#provas">Ver provas</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" aria-labelledby="titulo-slider">
+      <h2 id="titulo-slider">Viva a experiência</h2>
+      <div class="slider" id="slider" role="region" aria-roledescription="carrossel" aria-label="Imagens de divulgação do evento">
+        <div class="slider-track" id="slider-track">
+          <figure class="slide"><img src="img/slide1.jpg" alt="Rua de coqueiros em frente ao mar de Maceió"><figcaption>Corra de frente para o mar de Maceió</figcaption></figure>
+          <figure class="slide"><img src="img/slide2.jpg" alt="Guarda-sóis azuis em uma praia de Maceió"><figcaption>Depois da prova, areia e guarda-sol te esperam</figcaption></figure>
+          <figure class="slide"><img src="img/slide3.jpg" alt="Arco-íris atrás de um coqueiro inclinado sobre o mar"><figcaption>Até o arco-íris vem torcer por você</figcaption></figure>
+          <figure class="slide"><img src="img/slide4.jpg" alt="Pôr do sol com silhuetas de coqueiros na beira-mar"><figcaption>Um fim de tarde que vale a viagem</figcaption></figure>
+          <figure class="slide"><img src="img/slide5.jpg" alt="Lua cheia sobre o mar entre coqueiros"><figcaption>Noites de lua cheia na orla</figcaption></figure>
+        </div>
+        <button class="slider-btn prev" id="slider-prev" aria-label="Slide anterior">&#10094;</button>
+        <button class="slider-btn next" id="slider-next" aria-label="Próximo slide">&#10095;</button>
+        <div class="slider-dots" id="slider-dots" aria-label="Escolher slide"></div>
+      </div>
+    </section>
+
+    <section class="container section" id="provas" aria-labelledby="titulo-provas">
+      <h2 id="titulo-provas">Provas e distâncias</h2>
+      <p>Escolha a sua distância. Todas passam pela orla de Maceió, em percurso plano.</p>
+      <div class="provas">
+      <article class="prova">
+        <h3>5 km</h3>
+        <p class="prova-sub">Corrida curta para começar</p>
+        <dl>
+          <dt>Idade mínima</dt><dd>14 anos</dd>
+          <dt>Largada</dt><dd>Sábado, 7/ago, 6h00</dd>
+          <dt>Tempo limite</dt><dd>2 h</dd>
+        </dl>
+      </article>
+      <article class="prova">
+        <h3>10 km</h3>
+        <p class="prova-sub">Ritmo forte pela orla</p>
+        <dl>
+          <dt>Idade mínima</dt><dd>16 anos</dd>
+          <dt>Largada</dt><dd>Sábado, 7/ago, 6h10</dd>
+          <dt>Tempo limite</dt><dd>2 h</dd>
+        </dl>
+      </article>
+      <article class="prova">
+        <h3>21 km</h3>
+        <p class="prova-sub">Meia maratona</p>
+        <dl>
+          <dt>Idade mínima</dt><dd>18 anos</dd>
+          <dt>Largada</dt><dd>Sábado, 7/ago, 4h40</dd>
+          <dt>Tempo limite</dt><dd>3 h</dd>
+        </dl>
+      </article>
+      <article class="prova">
+        <h3>42 km</h3>
+        <p class="prova-sub">Maratona completa</p>
+        <dl>
+          <dt>Idade mínima</dt><dd>20 anos</dd>
+          <dt>Largada</dt><dd>Domingo, 8/ago, 4h30</dd>
+          <dt>Tempo limite</dt><dd>6 h</dd>
+        </dl>
+      </article>
+      </div>
+    </section>
+
+    <section class="container section" aria-labelledby="titulo-info">
+      <h2 id="titulo-info">Informações importantes</h2>
+      <div class="cards">
+        <article class="card"><h3>Percurso</h3><p>Largada na orla da Ponta Verde, com retorno pela orla da Pajuçara. Hidratação a cada 2,5 km e postos médicos ao longo da prova.</p></article>
+        <article class="card"><h3>Retirada do kit</h3><p>Dias 5 e 6 de agosto de 2027, das 10h às 20h. Leve documento oficial com foto. O chip é obrigatório.</p></article>
+        <article class="card"><h3>Dia da prova</h3><p>Chegue com 1 hora de antecedência. O guarda-volumes fica na área de largada, e as medalhas são entregues na chegada.</p></article>
+      </div>
+      <div class="acoes acoes-left">
+        <a class="btn" href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a>
+        <a class="btn btn-outline-dark" href="docs/manual-de-inscricao.pdf" target="_blank" rel="noopener">Manual de inscrição (PDF)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-labelledby="ft-contato">
+        <h2 id="ft-contato">Contato</h2>
+        <address>
+          <p>E-mail: contato@exemplo.com.br</p>
+          <p>Telefone: (82) 0000-0000</p>
+          <p>Atendimento: segunda a sexta, das 9h às 17h</p>
+        </address>
+      </section>
+      <section aria-labelledby="ft-links">
+        <h2 id="ft-links">Links úteis</h2>
+        <ul>
+          <li><a href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a></li>
+          <li><a href="docs/manual-de-inscricao.pdf" target="_blank" rel="noopener">Manual de inscrição (PDF)</a></li>
+          <li><a href="termo-de-responsabilidade.html">Termo de responsabilidade</a></li>
+          <li><a href="faq.html">Perguntas frequentes</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="ft-aviso">
+        <h2 id="ft-aviso">Sobre este site</h2>
+        <p>Projeto acadêmico fictício. Evento, contatos e documentos criados para a disciplina de Introdução ao Desenvolvimento Web. Fotos: acervo próprio do autor.</p>
+      </section>
+    </div>
+    <div class="container footer-base">
+      <p>&copy; 2026 Maratona Orla de Maceió. Todos os direitos reservados.</p>
+      <p>Projeto concluído em <time datetime="2026-12-13">13/12/2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>

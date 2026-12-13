@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Termo de Responsabilidade - Maratona Orla de Maceió 2027, corrida entre a Ponta Verde e a Pajuçara.">
+  <title>Termo de Responsabilidade | Maratona Orla de Maceió</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+<script src="js/menu.js" defer></script>
+<script src="js/termo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Maratona Orla de Maceió - Página inicial">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span>Maratona <strong>Orla de Maceió</strong></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu</span>&#9776;
+      </button>
+      <nav aria-label="Menu principal">
+        <ul class="menu" id="menu-principal">
+          <li><a href="index.html">Página Inicial</a></li>
+          <li><a href="inscricoes.html">Inscrições</a></li>
+          <li><a href="a-cidade.html">A Cidade</a></li>
+          <li><a href="proximas-maratonas.html">Próximas Maratonas</a></li>
+          <li><a href="termo-de-responsabilidade.html" aria-current="page">Termo de Responsabilidade</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-title"><div class="container"><h1>Termo de Responsabilidade</h1><p>Leia o termo abaixo com atenção. O aceite também é exigido no formulário de inscrição.</p></div></section>
+    <section class="container section">
+      <div class="pdf-wrap">
+        <object data="docs/termo-de-responsabilidade.pdf#view=FitH" type="application/pdf" aria-label="Termo de responsabilidade em PDF">
+          <iframe src="docs/termo-de-responsabilidade.pdf" title="Termo de responsabilidade em PDF"></iframe>
+          <p>Seu navegador não conseguiu exibir o PDF. <a href="docs/termo-de-responsabilidade.pdf" target="_blank" rel="noopener">Abrir o termo em uma nova aba</a>.</p>
+        </object>
+      </div>
+
+      <form id="form-termo" class="form" novalidate>
+        <div id="termo-erro" class="alert alert-erro" role="alert" hidden></div>
+        <fieldset>
+          <legend>Confirmação</legend>
+          <div class="field">
+            <label for="termo-nome">Nome completo</label>
+            <input type="text" id="termo-nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="field field-check">
+            <input type="checkbox" id="termo-aceite" name="aceite" required>
+            <label for="termo-aceite">Li e aceito o Termo de Responsabilidade.</label>
+          </div>
+        </fieldset>
+        <button type="submit" class="btn">Confirmar e aceitar</button>
+        <div id="termo-ok" class="alert alert-ok" role="status" hidden></div>
+      </form>
+      <p class="nota">Para concluir sua inscrição, marque também o aceite no <a href="inscricoes.html">formulário de inscrição</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-labelledby="ft-contato">
+        <h2 id="ft-contato">Contato</h2>
+        <address>
+          <p>E-mail: contato@exemplo.com.br</p>
+          <p>Telefone: (82) 0000-0000</p>
+          <p>Atendimento: segunda a sexta, das 9h às 17h</p>
+        </address>
+      </section>
+      <section aria-labelledby="ft-links">
+        <h2 id="ft-links">Links úteis</h2>
+        <ul>
+          <li><a href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a></li>
+          <li><a href="docs/manual-de-inscricao.pdf" target="_blank" rel="noopener">Manual de inscrição (PDF)</a></li>
+          <li><a href="termo-de-responsabilidade.html">Termo de responsabilidade</a></li>
+          <li><a href="faq.html">Perguntas frequentes</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="ft-aviso">
+        <h2 id="ft-aviso">Sobre este site</h2>
+        <p>Projeto acadêmico fictício. Evento, contatos e documentos criados para a disciplina de Introdução ao Desenvolvimento Web. Fotos: acervo próprio do autor.</p>
+      </section>
+    </div>
+    <div class="container footer-base">
+      <p>&copy; 2026 Maratona Orla de Maceió. Todos os direitos reservados.</p>
+      <p>Projeto concluído em <time datetime="2026-12-13">13/12/2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>

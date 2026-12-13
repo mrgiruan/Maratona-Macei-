@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inscrições - Maratona Orla de Maceió 2027, corrida entre a Ponta Verde e a Pajuçara.">
+  <title>Inscrições | Maratona Orla de Maceió</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+<script src="js/menu.js" defer></script>
+<script src="js/formulario.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Maratona Orla de Maceió - Página inicial">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span>Maratona <strong>Orla de Maceió</strong></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu</span>&#9776;
+      </button>
+      <nav aria-label="Menu principal">
+        <ul class="menu" id="menu-principal">
+          <li><a href="index.html">Página Inicial</a></li>
+          <li><a href="inscricoes.html" aria-current="page">Inscrições</a></li>
+          <li><a href="a-cidade.html">A Cidade</a></li>
+          <li><a href="proximas-maratonas.html">Próximas Maratonas</a></li>
+          <li><a href="termo-de-responsabilidade.html">Termo de Responsabilidade</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-title"><div class="container"><h1>Inscrições</h1><p>Preencha todos os campos para garantir sua vaga na Maratona Orla de Maceió 2027.</p></div></section>
+    <section class="container section">
+      <form id="form-inscricao" class="form" novalidate>
+        <div id="form-resumo" class="alert alert-erro" role="alert" hidden></div>
+
+        <fieldset>
+          <legend>Dados pessoais</legend>
+          <div class="field">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+            <span class="erro" id="erro-nome" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="nascimento">Data de nascimento</label>
+            <input type="date" id="nascimento" name="nascimento" autocomplete="bday" required>
+            <span class="erro" id="erro-nascimento" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="endereco">Endereço</label>
+            <input type="text" id="endereco" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro, cidade - UF" required>
+            <span class="erro" id="erro-endereco" aria-live="polite"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Filiação</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="mae">Nome da mãe</label>
+              <input type="text" id="mae" name="mae" required>
+              <span class="erro" id="erro-mae" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="pai">Nome do pai</label>
+              <input type="text" id="pai" name="pai" required>
+              <span class="erro" id="erro-pai" aria-live="polite"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Medidas</legend>
+          <div class="grid-3">
+            <div class="field">
+              <label for="peso">Peso (kg)</label>
+              <input type="number" id="peso" name="peso" min="20" max="300" step="0.1" inputmode="decimal" placeholder="ex.: 70.5" required>
+              <span class="erro" id="erro-peso" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="altura">Altura (cm)</label>
+              <input type="number" id="altura" name="altura" min="100" max="250" step="1" inputmode="numeric" placeholder="ex.: 175" required>
+              <span class="erro" id="erro-altura" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="imc">IMC (calculado)</label>
+              <input type="text" id="imc" name="imc" readonly placeholder="--" aria-describedby="imc-info">
+              <span class="imc-info" id="imc-info">Faixa permitida: 17 a 35</span>
+              <span class="erro" id="erro-imc" aria-live="polite"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Prova e termo</legend>
+          <div class="field">
+            <label for="distancia">Distância</label>
+            <select id="distancia" name="distancia" required>
+              <option value="">Selecione...</option>
+              <option value="5" data-idade="14">5 km (a partir de 14 anos)</option>
+              <option value="10" data-idade="16">10 km (a partir de 16 anos)</option>
+              <option value="21" data-idade="18">21 km (a partir de 18 anos)</option>
+              <option value="42" data-idade="20">42 km (a partir de 20 anos)</option>
+            </select>
+            <span class="erro" id="erro-distancia" aria-live="polite"></span>
+          </div>
+          <div class="field field-check">
+            <input type="checkbox" id="termo" name="termo" required>
+            <label for="termo">Li e aceito o <a href="termo-de-responsabilidade.html" target="_blank" rel="noopener">Termo de Responsabilidade</a>.</label>
+          </div>
+          <span class="erro" id="erro-termo" aria-live="polite"></span>
+        </fieldset>
+
+        <button type="submit" class="btn" id="btn-enviar">Enviar inscrição</button>
+        <div id="form-sucesso" class="alert alert-ok" role="status" hidden></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-labelledby="ft-contato">
+        <h2 id="ft-contato">Contato</h2>
+        <address>
+          <p>E-mail: contato@exemplo.com.br</p>
+          <p>Telefone: (82) 0000-0000</p>
+          <p>Atendimento: segunda a sexta, das 9h às 17h</p>
+        </address>
+      </section>
+      <section aria-labelledby="ft-links">
+        <h2 id="ft-links">Links úteis</h2>
+        <ul>
+          <li><a href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a></li>
+          <li><a href="docs/manual-de-inscricao.pdf" target="_blank" rel="noopener">Manual de inscrição (PDF)</a></li>
+          <li><a href="termo-de-responsabilidade.html">Termo de responsabilidade</a></li>
+          <li><a href="faq.html">Perguntas frequentes</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="ft-aviso">
+        <h2 id="ft-aviso">Sobre este site</h2>
+        <p>Projeto acadêmico fictício. Evento, contatos e documentos criados para a disciplina de Introdução ao Desenvolvimento Web. Fotos: acervo próprio do autor.</p>
+      </section>
+    </div>
+    <div class="container footer-base">
+      <p>&copy; 2026 Maratona Orla de Maceió. Todos os direitos reservados.</p>
+      <p>Projeto concluído em <time datetime="2026-12-13">13/12/2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>
