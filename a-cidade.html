@@ -11,21 +11,20 @@
 <script src="js/galeria.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Maratona Orla de Maceió - Página inicial">
+      <a class="logo" href="index.html">
         <img src="img/logo.svg" alt="" width="44" height="44">
         <span>Maratona <strong>Orla de Maceió</strong></span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal">
-        <span class="sr-only">Abrir menu</span>&#9776;
+      <button class="menu-toggle" id="menu-toggle">
+        &#9776; Menu
       </button>
-      <nav aria-label="Menu principal">
+      <nav>
         <ul class="menu" id="menu-principal">
           <li><a href="index.html">Página Inicial</a></li>
           <li><a href="inscricoes.html">Inscrições</a></li>
-          <li><a href="a-cidade.html" aria-current="page">A Cidade</a></li>
+          <li><a href="a-cidade.html" class="ativo">A Cidade</a></li>
           <li><a href="proximas-maratonas.html">Próximas Maratonas</a></li>
           <li><a href="termo-de-responsabilidade.html">Termo de Responsabilidade</a></li>
           <li><a href="faq.html">FAQ</a></li>
@@ -42,57 +41,57 @@
       <p>Clique em uma foto para vê-la em destaque. Fotos de acervo próprio do autor do projeto.</p>
       <ul class="galeria" id="galeria">
         <li>
-          <button class="thumb" type="button" data-full="img/coqueiral.jpg" data-titulo="Coqueiros ao entardecer" data-desc="Coqueiros inclinados pelo vento e a cidade ao fundo, na luz dourada do fim de tarde." aria-label="Ampliar foto: Coqueiros ao entardecer">
-            <img src="img/coqueiral.jpg" alt="Coqueiros ao entardecer" loading="lazy" style="object-position: center 40%">
+          <button class="thumb" type="button" data-full="img/coqueiral.jpg" data-titulo="Coqueiros ao entardecer" data-desc="Coqueiros inclinados pelo vento e a cidade ao fundo, na luz dourada do fim de tarde.">
+            <img src="img/coqueiral.jpg" alt="Coqueiros ao entardecer" style="object-position: center 40%">
             <span class="thumb-legenda">Coqueiros ao entardecer</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/calcadao.jpg" data-titulo="Calçadão arborizado" data-desc="Calçadão de pedras sombreado por coqueiros, de frente para o mar: um bom trecho para correr." aria-label="Ampliar foto: Calçadão arborizado">
-            <img src="img/calcadao.jpg" alt="Calçadão arborizado" loading="lazy" style="object-position: center 55%">
+          <button class="thumb" type="button" data-full="img/calcadao.jpg" data-titulo="Calçadão arborizado" data-desc="Calçadão de pedras sombreado por coqueiros, de frente para o mar: um bom trecho para correr.">
+            <img src="img/calcadao.jpg" alt="Calçadão arborizado" style="object-position: center 55%">
             <span class="thumb-legenda">Calçadão arborizado</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/curva-da-praia.jpg" data-titulo="Curva da orla" data-desc="A faixa de areia se abre em curva e deixa à mostra a linha de prédios da cidade." aria-label="Ampliar foto: Curva da orla">
-            <img src="img/curva-da-praia.jpg" alt="Curva da orla" loading="lazy" style="object-position: center 45%">
+          <button class="thumb" type="button" data-full="img/curva-da-praia.jpg" data-titulo="Curva da orla" data-desc="A faixa de areia se abre em curva e deixa à mostra a linha de prédios da cidade.">
+            <img src="img/curva-da-praia.jpg" alt="Curva da orla" style="object-position: center 45%">
             <span class="thumb-legenda">Curva da orla</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/por-do-sol.jpg" data-titulo="Pôr do sol nas pedras" data-desc="Ondas batendo nas pedras enquanto o sol se põe sobre o coqueiral." aria-label="Ampliar foto: Pôr do sol nas pedras">
-            <img src="img/por-do-sol.jpg" alt="Pôr do sol nas pedras" loading="lazy" style="object-position: center 62%">
+          <button class="thumb" type="button" data-full="img/por-do-sol.jpg" data-titulo="Pôr do sol nas pedras" data-desc="Ondas batendo nas pedras enquanto o sol se põe sobre o coqueiral.">
+            <img src="img/por-do-sol.jpg" alt="Pôr do sol nas pedras" style="object-position: center 62%">
             <span class="thumb-legenda">Pôr do sol nas pedras</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/mar-e-muro.jpg" data-titulo="Mar verde e calçada" data-desc="Água de cor esverdeada junto à calçada da orla, com a cidade ao longe." aria-label="Ampliar foto: Mar verde e calçada">
-            <img src="img/mar-e-muro.jpg" alt="Mar verde e calçada" loading="lazy" style="object-position: center 30%">
+          <button class="thumb" type="button" data-full="img/mar-e-muro.jpg" data-titulo="Mar verde e calçada" data-desc="Água de cor esverdeada junto à calçada da orla, com a cidade ao longe.">
+            <img src="img/mar-e-muro.jpg" alt="Mar verde e calçada" style="object-position: center 30%">
             <span class="thumb-legenda">Mar verde e calçada</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/vista-da-baia.jpg" data-titulo="Vista da baía" data-desc="Vista do alto da orla e da baía, com o porto de Maceió ao fundo." aria-label="Ampliar foto: Vista da baía">
-            <img src="img/vista-da-baia.jpg" alt="Vista da baía" loading="lazy" style="object-position: center 55%">
+          <button class="thumb" type="button" data-full="img/vista-da-baia.jpg" data-titulo="Vista da baía" data-desc="Vista do alto da orla e da baía, com o porto de Maceió ao fundo.">
+            <img src="img/vista-da-baia.jpg" alt="Vista da baía" style="object-position: center 55%">
             <span class="thumb-legenda">Vista da baía</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/orla-a-noite.jpg" data-titulo="Orla iluminada" data-desc="A orla à noite, com as luzes acompanhando a curva da praia." aria-label="Ampliar foto: Orla iluminada">
-            <img src="img/orla-a-noite.jpg" alt="Orla iluminada" loading="lazy" style="object-position: center 50%">
+          <button class="thumb" type="button" data-full="img/orla-a-noite.jpg" data-titulo="Orla iluminada" data-desc="A orla à noite, com as luzes acompanhando a curva da praia.">
+            <img src="img/orla-a-noite.jpg" alt="Orla iluminada" style="object-position: center 50%">
             <span class="thumb-legenda">Orla iluminada</span>
           </button>
         </li>
         <li>
-          <button class="thumb" type="button" data-full="img/lua-no-mar.jpg" data-titulo="Lua cheia sobre o mar" data-desc="Lua cheia refletida no mar, vista entre os coqueiros." aria-label="Ampliar foto: Lua cheia sobre o mar">
-            <img src="img/lua-no-mar.jpg" alt="Lua cheia sobre o mar" loading="lazy" style="object-position: center 50%">
+          <button class="thumb" type="button" data-full="img/lua-no-mar.jpg" data-titulo="Lua cheia sobre o mar" data-desc="Lua cheia refletida no mar, vista entre os coqueiros.">
+            <img src="img/lua-no-mar.jpg" alt="Lua cheia sobre o mar" style="object-position: center 50%">
             <span class="thumb-legenda">Lua cheia sobre o mar</span>
           </button>
         </li>
       </ul>
     </section>
 
-    <section class="container section" aria-labelledby="sobre-pontos">
+    <section class="container section">
       <h2 id="sobre-pontos">Principais pontos turísticos</h2>
       <dl class="pontos">
         <dt>Praia da Ponta Verde</dt><dd>Calçadão ondulado, quiosques e o mar calmo no coração da orla. É por aqui que acontece a largada.</dd>
@@ -106,20 +105,20 @@
       </dl>
     </section>
 
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto em destaque" hidden>
-      <button class="lb-fechar" id="lb-fechar" aria-label="Fechar">&times;</button>
-      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Foto anterior">&#10094;</button>
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-fechar" id="lb-fechar">&times;</button>
+      <button class="lb-nav lb-prev" id="lb-prev">&#10094;</button>
       <figure>
         <img id="lb-img" src="" alt="">
         <figcaption><strong id="lb-titulo"></strong><span id="lb-desc"></span></figcaption>
       </figure>
-      <button class="lb-nav lb-next" id="lb-next" aria-label="Próxima foto">&#10095;</button>
+      <button class="lb-nav lb-next" id="lb-next">&#10095;</button>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <section aria-labelledby="ft-contato">
+      <section>
         <h2 id="ft-contato">Contato</h2>
         <address>
           <p>E-mail: contato@exemplo.com.br</p>
@@ -127,7 +126,7 @@
           <p>Atendimento: segunda a sexta, das 9h às 17h</p>
         </address>
       </section>
-      <section aria-labelledby="ft-links">
+      <section>
         <h2 id="ft-links">Links úteis</h2>
         <ul>
           <li><a href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a></li>
@@ -136,7 +135,7 @@
           <li><a href="faq.html">Perguntas frequentes</a></li>
         </ul>
       </section>
-      <section aria-labelledby="ft-aviso">
+      <section>
         <h2 id="ft-aviso">Sobre este site</h2>
         <p>Projeto acadêmico fictício. Evento, contatos e documentos criados para a disciplina de Introdução ao Desenvolvimento Web. Fotos: acervo próprio do autor.</p>
       </section>

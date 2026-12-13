@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logotipo Maratona Orla de Maceió">
+<circle cx="32" cy="32" r="30" fill="#0b7f8c"/><path d="M4 44 Q 14 38 24 44 T 44 44 T 62 44 L62 52 Q 32 66 4 52 Z" fill="#3cc6c0"/>
+<circle cx="46" cy="16" r="6" fill="#ffd166"/>
+<circle cx="30" cy="14" r="4.5" fill="#fff"/><path d="M29 19 L25 30 L18 40 M25 30 L34 36 L34 44 M28 22 L18 24 L15 19 M28 22 L38 26 L42 21" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

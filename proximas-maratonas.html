@@ -10,22 +10,21 @@
 <script src="js/menu.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Maratona Orla de Maceió - Página inicial">
+      <a class="logo" href="index.html">
         <img src="img/logo.svg" alt="" width="44" height="44">
         <span>Maratona <strong>Orla de Maceió</strong></span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal">
-        <span class="sr-only">Abrir menu</span>&#9776;
+      <button class="menu-toggle" id="menu-toggle">
+        &#9776; Menu
       </button>
-      <nav aria-label="Menu principal">
+      <nav>
         <ul class="menu" id="menu-principal">
           <li><a href="index.html">Página Inicial</a></li>
           <li><a href="inscricoes.html">Inscrições</a></li>
           <li><a href="a-cidade.html">A Cidade</a></li>
-          <li><a href="proximas-maratonas.html" aria-current="page">Próximas Maratonas</a></li>
+          <li><a href="proximas-maratonas.html" class="ativo">Próximas Maratonas</a></li>
           <li><a href="termo-de-responsabilidade.html">Termo de Responsabilidade</a></li>
           <li><a href="faq.html">FAQ</a></li>
           
@@ -59,7 +58,7 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <section aria-labelledby="ft-contato">
+      <section>
         <h2 id="ft-contato">Contato</h2>
         <address>
           <p>E-mail: contato@exemplo.com.br</p>
@@ -67,7 +66,7 @@
           <p>Atendimento: segunda a sexta, das 9h às 17h</p>
         </address>
       </section>
-      <section aria-labelledby="ft-links">
+      <section>
         <h2 id="ft-links">Links úteis</h2>
         <ul>
           <li><a href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a></li>
@@ -76,7 +75,7 @@
           <li><a href="faq.html">Perguntas frequentes</a></li>
         </ul>
       </section>
-      <section aria-labelledby="ft-aviso">
+      <section>
         <h2 id="ft-aviso">Sobre este site</h2>
         <p>Projeto acadêmico fictício. Evento, contatos e documentos criados para a disciplina de Introdução ao Desenvolvimento Web. Fotos: acervo próprio do autor.</p>
       </section>

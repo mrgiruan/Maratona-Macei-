@@ -12,19 +12,18 @@
 <script src="js/slider.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Maratona Orla de Maceió - Página inicial">
+      <a class="logo" href="index.html">
         <img src="img/logo.svg" alt="" width="44" height="44">
         <span>Maratona <strong>Orla de Maceió</strong></span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal">
-        <span class="sr-only">Abrir menu</span>&#9776;
+      <button class="menu-toggle" id="menu-toggle">
+        &#9776; Menu
       </button>
-      <nav aria-label="Menu principal">
+      <nav>
         <ul class="menu" id="menu-principal">
-          <li><a href="index.html" aria-current="page">Página Inicial</a></li>
+          <li><a href="index.html" class="ativo">Página Inicial</a></li>
           <li><a href="inscricoes.html">Inscrições</a></li>
           <li><a href="a-cidade.html">A Cidade</a></li>
           <li><a href="proximas-maratonas.html">Próximas Maratonas</a></li>
@@ -37,13 +36,13 @@
   </header>
 
   <main id="conteudo">
-    <section class="banner" aria-labelledby="titulo-banner">
+    <section class="banner">
       <div class="container">
         <p class="eyebrow">8 de agosto de 2027 &middot; Maceió - AL</p>
         <h1 id="titulo-banner">Maratona Orla de Maceió</h1>
         <p class="lead">Corra entre a Ponta Verde e a Pajuçara, de frente para o mar do Paraíso das Águas.</p>
 
-        <div id="contagem" class="countdown" data-evento="2027-08-08T04:30:00-03:00" role="timer" aria-live="off" aria-label="Contagem regressiva para a largada da maratona">
+        <div id="contagem" class="countdown" data-evento="2027-08-08T04:30:00-03:00">
           <div class="cd-item"><span id="cd-dias" class="cd-num">--</span><span class="cd-label">dias</span></div>
           <div class="cd-item"><span id="cd-horas" class="cd-num">--</span><span class="cd-label">horas</span></div>
           <div class="cd-item"><span id="cd-minutos" class="cd-num">--</span><span class="cd-label">minutos</span></div>
@@ -57,9 +56,9 @@
       </div>
     </section>
 
-    <section class="container section" aria-labelledby="titulo-slider">
+    <section class="container section">
       <h2 id="titulo-slider">Viva a experiência</h2>
-      <div class="slider" id="slider" role="region" aria-roledescription="carrossel" aria-label="Imagens de divulgação do evento">
+      <div class="slider" id="slider">
         <div class="slider-track" id="slider-track">
           <figure class="slide"><img src="img/slide1.jpg" alt="Rua de coqueiros em frente ao mar de Maceió"><figcaption>Corra de frente para o mar de Maceió</figcaption></figure>
           <figure class="slide"><img src="img/slide2.jpg" alt="Guarda-sóis azuis em uma praia de Maceió"><figcaption>Depois da prova, areia e guarda-sol te esperam</figcaption></figure>
@@ -67,13 +66,13 @@
           <figure class="slide"><img src="img/slide4.jpg" alt="Pôr do sol com silhuetas de coqueiros na beira-mar"><figcaption>Um fim de tarde que vale a viagem</figcaption></figure>
           <figure class="slide"><img src="img/slide5.jpg" alt="Lua cheia sobre o mar entre coqueiros"><figcaption>Noites de lua cheia na orla</figcaption></figure>
         </div>
-        <button class="slider-btn prev" id="slider-prev" aria-label="Slide anterior">&#10094;</button>
-        <button class="slider-btn next" id="slider-next" aria-label="Próximo slide">&#10095;</button>
-        <div class="slider-dots" id="slider-dots" aria-label="Escolher slide"></div>
+        <button class="slider-btn prev" id="slider-prev">&#10094;</button>
+        <button class="slider-btn next" id="slider-next">&#10095;</button>
+        <div class="slider-dots" id="slider-dots"></div>
       </div>
     </section>
 
-    <section class="container section" id="provas" aria-labelledby="titulo-provas">
+    <section class="container section" id="provas">
       <h2 id="titulo-provas">Provas e distâncias</h2>
       <p>Escolha a sua distância. Todas passam pela orla de Maceió, em percurso plano.</p>
       <div class="provas">
@@ -116,7 +115,7 @@
       </div>
     </section>
 
-    <section class="container section" aria-labelledby="titulo-info">
+    <section class="container section">
       <h2 id="titulo-info">Informações importantes</h2>
       <div class="cards">
         <article class="card"><h3>Percurso</h3><p>Largada na orla da Ponta Verde, com retorno pela orla da Pajuçara. Hidratação a cada 2,5 km e postos médicos ao longo da prova.</p></article>
@@ -132,7 +131,7 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <section aria-labelledby="ft-contato">
+      <section>
         <h2 id="ft-contato">Contato</h2>
         <address>
           <p>E-mail: contato@exemplo.com.br</p>
@@ -140,7 +139,7 @@
           <p>Atendimento: segunda a sexta, das 9h às 17h</p>
         </address>
       </section>
-      <section aria-labelledby="ft-links">
+      <section>
         <h2 id="ft-links">Links úteis</h2>
         <ul>
           <li><a href="docs/regulamento.pdf" target="_blank" rel="noopener">Regulamento (PDF)</a></li>
@@ -149,7 +148,7 @@
           <li><a href="faq.html">Perguntas frequentes</a></li>
         </ul>
       </section>
-      <section aria-labelledby="ft-aviso">
+      <section>
         <h2 id="ft-aviso">Sobre este site</h2>
         <p>Projeto acadêmico fictício. Evento, contatos e documentos criados para a disciplina de Introdução ao Desenvolvimento Web. Fotos: acervo próprio do autor.</p>
       </section>
