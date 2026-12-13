@@ -23,6 +23,39 @@ function pegar(id) {
   return document.getElementById(id);
 }
 
+// ---- Controle de inscrições repetidas (guardadas no navegador com localStorage)
+var inscricoesMemoria = [];
+
+function lerInscricoes() {
+  try {
+    var texto = localStorage.getItem("inscricoes");
+    if (texto) {
+      return JSON.parse(texto);
+    }
+    return [];
+  } catch (erro) {
+    return inscricoesMemoria;
+  }
+}
+
+function salvarInscricoes(lista) {
+  inscricoesMemoria = lista;
+  try {
+    localStorage.setItem("inscricoes", JSON.stringify(lista));
+  } catch (erro) {
+    // sem localStorage: vale só até fechar a página
+  }
+}
+
+// a pessoa é identificada pelo nome + data de nascimento
+function chavePessoa() {
+  return pegar("nome").value.trim().toLowerCase() + "|" + pegar("nascimento").value;
+}
+
+function atualizarTotal() {
+  pegar("total-inscricoes").textContent = lerInscricoes().length;
+}
+
 // IMC = peso / (altura em metros)²
 function calcularIMC() {
   var peso = parseFloat(pegar("peso").value);
@@ -122,7 +155,20 @@ function validar() {
     erros.push(msgImc + " Não é possível enviar a inscrição.");
   }
 
-  // 6) aceite do termo
+  // 6) cada pessoa só pode se inscrever uma vez (em qualquer prova)
+  if (pegar("nome").value.trim() !== "" && nasc !== "") {
+    var lista = lerInscricoes();
+    for (var j = 0; j < lista.length; j++) {
+      if (lista[j].chave === chavePessoa()) {
+        var jaTem = "Já existe uma inscrição de " + pegar("nome").value.trim() + " (prova de " + lista[j].distancia + " km). Cada pessoa pode se inscrever apenas uma vez.";
+        marcar("nome", jaTem);
+        erros.push(jaTem);
+        break;
+      }
+    }
+  }
+
+  // 7) aceite do termo
   pegar("erro-termo").textContent = "";
   if (pegar("termo").checked === false) {
     pegar("erro-termo").textContent = "É necessário aceitar o Termo de Responsabilidade.";
@@ -133,6 +179,15 @@ function validar() {
 }
 
 // o IMC aparece enquanto a pessoa digita
+// botão usado nos testes: apaga as inscrições guardadas neste navegador
+pegar("limpar-inscricoes").onclick = function () {
+  salvarInscricoes([]);
+  atualizarTotal();
+  resumo.hidden = true;
+  sucesso.hidden = true;
+};
+atualizarTotal();
+
 pegar("peso").oninput = atualizarIMC;
 pegar("altura").oninput = atualizarIMC;
 
@@ -151,6 +206,12 @@ form.onsubmit = function (e) {
     resumo.scrollIntoView();
     return;
   }
+
+  // guarda a inscrição para impedir repetições
+  var inscricoes = lerInscricoes();
+  inscricoes.push({ chave: chavePessoa(), distancia: pegar("distancia").value });
+  salvarInscricoes(inscricoes);
+  atualizarTotal();
 
   resumo.hidden = true;
   sucesso.hidden = false;
